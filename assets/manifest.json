@@ -1,0 +1,492 @@
+[
+  {
+    "id": "ice-rhino",
+    "name": "빙갑 코뿔소",
+    "category": "monsters/snow",
+    "source_name": "빙갑 코뿔소.webp",
+    "src": "assets/monsters/snow/ice-rhino.webp",
+    "thumbnail": "assets/thumbs/monsters/snow/ice-rhino.webp",
+    "width": 1216,
+    "height": 832
+  },
+  {
+    "id": "cave-troll",
+    "name": "설굴 트롤",
+    "category": "monsters/snow",
+    "source_name": "설굴 트롤.webp",
+    "src": "assets/monsters/snow/cave-troll.webp",
+    "thumbnail": "assets/thumbs/monsters/snow/cave-troll.webp",
+    "width": 1216,
+    "height": 832
+  },
+  {
+    "id": "saber-tiger",
+    "name": "설산 검치호",
+    "category": "monsters/snow",
+    "source_name": "설산 검치호.webp",
+    "src": "assets/monsters/snow/saber-tiger.webp",
+    "thumbnail": "assets/thumbs/monsters/snow/saber-tiger.webp",
+    "width": 1216,
+    "height": 832
+  },
+  {
+    "id": "yeti",
+    "name": "설산 에티",
+    "category": "monsters/snow",
+    "source_name": "설산 에티.webp",
+    "src": "assets/monsters/snow/yeti.webp",
+    "thumbnail": "assets/thumbs/monsters/snow/yeti.webp",
+    "width": 1216,
+    "height": 832
+  },
+  {
+    "id": "brush-spider",
+    "name": "수풀거미",
+    "category": "monsters/forest",
+    "source_name": "수풀거미.webp",
+    "src": "assets/monsters/forest/brush-spider.webp",
+    "thumbnail": "assets/thumbs/monsters/forest/brush-spider.webp",
+    "width": 1216,
+    "height": 832
+  },
+  {
+    "id": "skeleton",
+    "name": "스켈레톤 보초",
+    "category": "monsters/forest",
+    "source_name": "스켈레톤 보초.webp",
+    "src": "assets/monsters/forest/skeleton.webp",
+    "thumbnail": "assets/thumbs/monsters/forest/skeleton.webp",
+    "width": 1216,
+    "height": 832
+  },
+  {
+    "id": "irene",
+    "name": "아이린",
+    "category": "characters",
+    "source_name": "아이린.webp",
+    "src": "assets/characters/irene.webp",
+    "thumbnail": "assets/thumbs/characters/irene.webp",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "id": "amphiptere",
+    "name": "암피프테레",
+    "category": "monsters/peak",
+    "source_name": "암피프테레.webp",
+    "src": "assets/monsters/peak/amphiptere.webp",
+    "thumbnail": "assets/thumbs/monsters/peak/amphiptere.webp",
+    "width": 1216,
+    "height": 832
+  },
+  {
+    "id": "grassland",
+    "name": "야영_깨달음의 초원",
+    "category": "camps",
+    "source_name": "야영_깨달음의 초원.webp",
+    "src": "assets/camps/grassland.webp",
+    "thumbnail": "assets/thumbs/camps/grassland.webp",
+    "width": 1408,
+    "height": 576
+  },
+  {
+    "id": "peak",
+    "name": "야영_드래곤의 영봉",
+    "category": "camps",
+    "source_name": "야영_드래곤의 영봉.webp",
+    "src": "assets/camps/peak.webp",
+    "thumbnail": "assets/thumbs/camps/peak.webp",
+    "width": 1408,
+    "height": 576
+  },
+  {
+    "id": "snow",
+    "name": "야영_만년설산",
+    "category": "camps",
+    "source_name": "야영_만년설산.webp",
+    "src": "assets/camps/snow.webp",
+    "thumbnail": "assets/thumbs/camps/snow.webp",
+    "width": 1408,
+    "height": 576
+  },
+  {
+    "id": "forest",
+    "name": "야영_초심자의 숲",
+    "category": "camps",
+    "source_name": "야영_초심자의 숲.webp",
+    "src": "assets/camps/forest.webp",
+    "thumbnail": "assets/thumbs/camps/forest.webp",
+    "width": 1408,
+    "height": 576
+  },
+  {
+    "id": "base",
+    "name": "야영지",
+    "category": "camps",
+    "source_name": "야영지.webp",
+    "src": "assets/camps/base.webp",
+    "thumbnail": "assets/thumbs/camps/base.webp",
+    "width": 1408,
+    "height": 576
+  },
+  {
+    "id": "dark-dragon",
+    "name": "어둠의 드래곤",
+    "category": "monsters/peak",
+    "source_name": "어둠의 드래곤.webp",
+    "src": "assets/monsters/peak/dark-dragon.webp",
+    "thumbnail": "assets/thumbs/monsters/peak/dark-dragon.webp",
+    "width": 1216,
+    "height": 832
+  },
+  {
+    "id": "young-treant",
+    "name": "어린 나무정령",
+    "category": "monsters/forest",
+    "source_name": "어린 나무정령.webp",
+    "src": "assets/monsters/forest/young-treant.webp",
+    "thumbnail": "assets/thumbs/monsters/forest/young-treant.webp",
+    "width": 1216,
+    "height": 832
+  },
+  {
+    "id": "drake",
+    "name": "영봉 드레이크",
+    "category": "monsters/peak",
+    "source_name": "영봉 드레이크.webp",
+    "src": "assets/monsters/peak/drake.webp",
+    "thumbnail": "assets/thumbs/monsters/peak/drake.webp",
+    "width": 1216,
+    "height": 832
+  },
+  {
+    "id": "dew-slime",
+    "name": "이슬 슬라임",
+    "category": "monsters/forest",
+    "source_name": "이슬 슬라임.webp",
+    "src": "assets/monsters/forest/dew-slime.webp",
+    "thumbnail": "assets/thumbs/monsters/forest/dew-slime.webp",
+    "width": 1216,
+    "height": 832
+  },
+  {
+    "id": "forest",
+    "name": "초심자의 숲",
+    "category": "locations",
+    "source_name": "초심자의 숲.webp",
+    "src": "assets/locations/forest.webp",
+    "thumbnail": "assets/thumbs/locations/forest.webp",
+    "width": 1408,
+    "height": 576
+  },
+  {
+    "id": "ogre",
+    "name": "초원 오거",
+    "category": "monsters/grassland",
+    "source_name": "초원 오거.webp",
+    "src": "assets/monsters/grassland/ogre.webp",
+    "thumbnail": "assets/thumbs/monsters/grassland/ogre.webp",
+    "width": 1216,
+    "height": 832
+  },
+  {
+    "id": "katrin",
+    "name": "카트린",
+    "category": "characters",
+    "source_name": "카트린.webp",
+    "src": "assets/characters/katrin.webp",
+    "thumbnail": "assets/thumbs/characters/katrin.webp",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "id": "blade-bird",
+    "name": "칼날깃 타조",
+    "category": "monsters/grassland",
+    "source_name": "칼날깃 타조.webp",
+    "src": "assets/monsters/grassland/blade-bird.webp",
+    "thumbnail": "assets/thumbs/monsters/grassland/blade-bird.webp",
+    "width": 1216,
+    "height": 832
+  },
+  {
+    "id": "chimera",
+    "name": "키메라",
+    "category": "monsters/grassland",
+    "source_name": "키메라.webp",
+    "src": "assets/monsters/grassland/chimera.webp",
+    "thumbnail": "assets/thumbs/monsters/grassland/chimera.webp",
+    "width": 1216,
+    "height": 832
+  },
+  {
+    "id": "pegasus",
+    "name": "페가수스",
+    "category": "monsters/grassland",
+    "source_name": "페가수스.webp",
+    "src": "assets/monsters/grassland/pegasus.webp",
+    "thumbnail": "assets/thumbs/monsters/grassland/pegasus.webp",
+    "width": 1216,
+    "height": 832
+  },
+  {
+    "id": "storm-bison",
+    "name": "폭풍뿔 들소",
+    "category": "monsters/grassland",
+    "source_name": "폭풍뿔 들소.webp",
+    "src": "assets/monsters/grassland/storm-bison.webp",
+    "thumbnail": "assets/thumbs/monsters/grassland/storm-bison.webp",
+    "width": 1216,
+    "height": 832
+  },
+  {
+    "id": "griffin",
+    "name": "황금갈기 그리폰",
+    "category": "monsters/grassland",
+    "source_name": "황금갈기 그리폰.webp",
+    "src": "assets/monsters/grassland/griffin.webp",
+    "thumbnail": "assets/thumbs/monsters/grassland/griffin.webp",
+    "width": 1216,
+    "height": 832
+  },
+  {
+    "id": "obsidian-guard",
+    "name": "흑요석 용각병",
+    "category": "monsters/peak",
+    "source_name": "흑요석 용각병.webp",
+    "src": "assets/monsters/peak/obsidian-guard.webp",
+    "thumbnail": "assets/thumbs/monsters/peak/obsidian-guard.webp",
+    "width": 1216,
+    "height": 832
+  },
+  {
+    "id": "user-male",
+    "name": "{user}(남)",
+    "category": "characters",
+    "source_name": "{user}(남).webp",
+    "src": "assets/characters/user-male.webp",
+    "thumbnail": "assets/thumbs/characters/user-male.webp",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "id": "user-female",
+    "name": "{user}(여)",
+    "category": "characters",
+    "source_name": "{user}(여).webp",
+    "src": "assets/characters/user-female.webp",
+    "thumbnail": "assets/thumbs/characters/user-female.webp",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "id": "thorn-boar",
+    "name": "가시 멧돼지",
+    "category": "monsters/forest",
+    "source_name": "가시 멧돼지.webp",
+    "src": "assets/monsters/forest/thorn-boar.webp",
+    "thumbnail": "assets/thumbs/monsters/forest/thorn-boar.webp",
+    "width": 1216,
+    "height": 832
+  },
+  {
+    "id": "mammoth",
+    "name": "거대 매머드",
+    "category": "monsters/snow",
+    "source_name": "거대 매머드.webp",
+    "src": "assets/monsters/snow/mammoth.webp",
+    "thumbnail": "assets/thumbs/monsters/snow/mammoth.webp",
+    "width": 1216,
+    "height": 832
+  },
+  {
+    "id": "goblin",
+    "name": "고블린",
+    "category": "monsters/forest",
+    "source_name": "고블린.webp",
+    "src": "assets/monsters/forest/goblin.webp",
+    "thumbnail": "assets/thumbs/monsters/forest/goblin.webp",
+    "width": 1216,
+    "height": 832
+  },
+  {
+    "id": "grassland",
+    "name": "깨달음의 초원",
+    "category": "locations",
+    "source_name": "깨달음의 초원.webp",
+    "src": "assets/locations/grassland.webp",
+    "thumbnail": "assets/thumbs/locations/grassland.webp",
+    "width": 1408,
+    "height": 576
+  },
+  {
+    "id": "avalanche-golem",
+    "name": "눈사태 골렘",
+    "category": "monsters/snow",
+    "source_name": "눈사태 골렘.webp",
+    "src": "assets/monsters/snow/avalanche-golem.webp",
+    "thumbnail": "assets/thumbs/monsters/snow/avalanche-golem.webp",
+    "width": 1216,
+    "height": 832
+  },
+  {
+    "id": "wolf",
+    "name": "늑대",
+    "category": "monsters/forest",
+    "source_name": "늑대.webp",
+    "src": "assets/monsters/forest/wolf.webp",
+    "thumbnail": "assets/thumbs/monsters/forest/wolf.webp",
+    "width": 1216,
+    "height": 832
+  },
+  {
+    "id": "acorn-mimic",
+    "name": "도토리 흉내쟁이",
+    "category": "monsters/forest",
+    "source_name": "도토리 흉내쟁이.webp",
+    "src": "assets/monsters/forest/acorn-mimic.webp",
+    "thumbnail": "assets/thumbs/monsters/forest/acorn-mimic.webp",
+    "width": 1216,
+    "height": 832
+  },
+  {
+    "id": "mushroom",
+    "name": "독버섯 보행체",
+    "category": "monsters/forest",
+    "source_name": "독버섯 보행체.webp",
+    "src": "assets/monsters/forest/mushroom.webp",
+    "thumbnail": "assets/thumbs/monsters/forest/mushroom.webp",
+    "width": 1216,
+    "height": 832
+  },
+  {
+    "id": "peak",
+    "name": "드래곤의 영봉",
+    "category": "locations",
+    "source_name": "드래곤의 영봉.webp",
+    "src": "assets/locations/peak.webp",
+    "thumbnail": "assets/thumbs/locations/peak.webp",
+    "width": 1408,
+    "height": 576
+  },
+  {
+    "id": "roen",
+    "name": "로엔",
+    "category": "characters",
+    "source_name": "로엔.webp",
+    "src": "assets/characters/roen.webp",
+    "thumbnail": "assets/thumbs/characters/roen.webp",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "id": "snow",
+    "name": "만년설산",
+    "category": "locations",
+    "source_name": "만년설산.webp",
+    "src": "assets/locations/snow.webp",
+    "thumbnail": "assets/thumbs/locations/snow.webp",
+    "width": 1408,
+    "height": 576
+  },
+  {
+    "id": "guild-interior",
+    "name": "모험가 길드 내부",
+    "category": "locations",
+    "source_name": "모험가 길드 내부.webp",
+    "src": "assets/locations/guild-interior.webp",
+    "thumbnail": "assets/thumbs/locations/guild-interior.webp",
+    "width": 1408,
+    "height": 576
+  },
+  {
+    "id": "guild-relay",
+    "name": "모험가 길드 연락실",
+    "category": "locations",
+    "source_name": "모험가 길드 연락실.webp",
+    "src": "assets/locations/guild-relay.webp",
+    "thumbnail": "assets/thumbs/locations/guild-relay.webp",
+    "width": 1408,
+    "height": 576
+  },
+  {
+    "id": "guild",
+    "name": "모험가 길드",
+    "category": "locations",
+    "source_name": "모험가 길드.webp",
+    "src": "assets/locations/guild.webp",
+    "thumbnail": "assets/thumbs/locations/guild.webp",
+    "width": 1408,
+    "height": 576
+  },
+  {
+    "id": "water-dragon",
+    "name": "물의 용",
+    "category": "monsters/peak",
+    "source_name": "물의 용.webp",
+    "src": "assets/monsters/peak/water-dragon.webp",
+    "thumbnail": "assets/thumbs/monsters/peak/water-dragon.webp",
+    "width": 1216,
+    "height": 832
+  },
+  {
+    "id": "wind-dragon",
+    "name": "바람의 드래곤",
+    "category": "monsters/peak",
+    "source_name": "바람의 드래곤.webp",
+    "src": "assets/monsters/peak/wind-dragon.webp",
+    "thumbnail": "assets/thumbs/monsters/peak/wind-dragon.webp",
+    "width": 1216,
+    "height": 832
+  },
+  {
+    "id": "basilisk",
+    "name": "바실리스크",
+    "category": "monsters/grassland",
+    "source_name": "바실리스크.webp",
+    "src": "assets/monsters/grassland/basilisk.webp",
+    "thumbnail": "assets/thumbs/monsters/grassland/basilisk.webp",
+    "width": 1216,
+    "height": 832
+  },
+  {
+    "id": "earth-dragon",
+    "name": "바위 드래곤",
+    "category": "monsters/peak",
+    "source_name": "바위 드래곤.webp",
+    "src": "assets/monsters/peak/earth-dragon.webp",
+    "thumbnail": "assets/thumbs/monsters/peak/earth-dragon.webp",
+    "width": 1216,
+    "height": 832
+  },
+  {
+    "id": "thunder-dragon",
+    "name": "번개의 드래곤",
+    "category": "monsters/peak",
+    "source_name": "번개의 드래곤.webp",
+    "src": "assets/monsters/peak/thunder-dragon.webp",
+    "thumbnail": "assets/thumbs/monsters/peak/thunder-dragon.webp",
+    "width": 1216,
+    "height": 832
+  },
+  {
+    "id": "continent",
+    "name": "벨로니아 대륙",
+    "category": "locations",
+    "source_name": "벨로니아 대륙.webp",
+    "src": "assets/locations/continent.webp",
+    "thumbnail": "assets/thumbs/locations/continent.webp",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "id": "fire-dragon",
+    "name": "불의 용",
+    "category": "monsters/peak",
+    "source_name": "불의 용.webp",
+    "src": "assets/monsters/peak/fire-dragon.webp",
+    "thumbnail": "assets/thumbs/monsters/peak/fire-dragon.webp",
+    "width": 1216,
+    "height": 832
+  }
+]
